@@ -1,0 +1,54 @@
+{
+  "name": "dsh-siqqis-pet",
+  "version": "0.1.0",
+  "description": "Siqqis desktop pet bridge for DeepSeek Harness (DSH): write live agent activity to the local pet and expose connect/report/status tools.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./icon": "./icon.png",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "icon.png",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "siqqis",
+    "desktop-pet",
+    "live2d",
+    "status"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "Hmission"
+  },
+  "homepage": "https://github.com/Hmission/dsh-siqqis-pet#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hmission/dsh-siqqis-pet.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Hmission/dsh-siqqis-pet/issues"
+  },
+  "icon": "./icon.png",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "verify": "node --test"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

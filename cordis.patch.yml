@@ -1,0 +1,6 @@
+# Adds the Siqqis Pet bridge as an additive plugin row.
+# After install, call the siqqis_pet_connect tool once (or set SIQQIS_PET_HOME)
+# so agent activity is written to the desktop pet's data root.
+- insert:
+    - id: siqqis-pet
+      name: 'dsh-siqqis-pet'
